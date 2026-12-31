@@ -14,7 +14,7 @@ A small Node.js/Express web app, built to practise a delivery pipeline.
 | Port | `PORT` environment variable, default 3000 |
 | Version | `APP_VERSION` environment variable, default `local` |
 | Success check | `GET /health` returns 200 |
-| Planned hosting | Render |
+| Hosting | Render |
 
 ## Project documents
 - [Technical report](documentation/technical-report.md)
