@@ -50,3 +50,7 @@ After merging the pull request, update the local copy:
     git pull
 
 A push to `main` runs validate, publish and deploy. A pull request runs validate only.
+
+## How deployment is verified
+
+Each image is built with its commit ID as `APP_VERSION`. After triggering Render, the pipeline checks `/version` until it returns that ID, then checks `/health`. This confirms the new version is live, not just that an app is running.
