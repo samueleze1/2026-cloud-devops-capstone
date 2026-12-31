@@ -7,5 +7,5 @@ test('GET /health returns 200', async (t) => {
   t.after(() => server.close());
   await new Promise((resolve) => server.once('listening', resolve));
   const res = await fetch(`http://localhost:${server.address().port}/health`);
-  assert.strictEqual(res.status, 500);
+  assert.strictEqual(res.status, 200);
 });
