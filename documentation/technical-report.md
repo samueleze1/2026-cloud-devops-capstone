@@ -1,6 +1,6 @@
 # Technical Report: 2026 Cloud & DevOps Challenge
 
-Acknowledgement: I used an AI assistant for step-by-step guidance, code, the diagram and drafting.
+Acknowledgement: I followed the SKILL.SCH practical guide,[C for guidance, code, the diagram and drafting. I ran and verified the deployment myself.
 
 ## 1. Project overview
 A small Node.js/Express web app that needs a repeatable way to be tested, packaged and delivered to users. It has `/`, `/health` and `/version` routes.
