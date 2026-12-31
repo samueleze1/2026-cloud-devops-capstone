@@ -24,3 +24,29 @@ A small Node.js/Express web app, built to practise a delivery pipeline.
 - [Deployment, security and cost](documentation/deployment.md)
 
 Live app: https://two026-cloud-devops-capstone-latest.onrender.com
+
+## Git workflow
+
+Clone the repository:
+
+    git clone https://github.com/samueleze1/2026-cloud-devops-capstone.git
+
+Save and upload changes to `main`:
+
+    git add .
+    git status
+    git commit -m "Describe the change"
+    git push
+
+Test a change on a separate branch, then open a pull request:
+
+    git checkout -b break-test
+    git commit -am "Break test on purpose"
+    git push -u origin break-test
+
+After merging the pull request, update the local copy:
+
+    git checkout main
+    git pull
+
+A push to `main` runs validate, publish and deploy. A pull request runs validate only.
